@@ -15,6 +15,6 @@
     "mongoose": "^9.13.1"
   },
   "devDependencies": {
-    "mongodb-memory-server": "^11.3.0"
+    "mongodb-memory-server": "^11.4.0"
   }
 }
